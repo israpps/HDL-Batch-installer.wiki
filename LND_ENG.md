@@ -1,6 +1,9 @@
-# bienvenido a la wiki en español de HDL Batch Installer!
+# Welcome to the english wiki of HDL Batch Installer!
 
 
-+ [Como usar](https://github.com/israpps/HDL-Batch-installer/wiki/USAGE_SPA)
++ #### [how to use](https://github.com/israpps/HDL-Batch-installer/wiki/USAGE_ENG)
 
-+ [descargar](https://github.com/israpps/HDL-Batch-installer/releases)
++ #### [Download here](https://github.com/israpps/HDL-Batch-installer/releases)
+
+
++ #### [How to colaborate with translations](https://github.com/israpps/HDL-Batch-installer/wiki/INTERNAT)
