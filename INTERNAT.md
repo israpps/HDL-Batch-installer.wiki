@@ -1,11 +1,12 @@
 # How to translate this program:
 
-1. Download the [latest .pot file]() (this file is the Translation template)
+1. Download the latest .pot file from the releases section (this file is the Translation template)
+
 2. Download [POEDit](https://poedit.net/)
 
 > you'll use POEDit to:  Create the Translation File (`.po`) and translate the strings (text printed in red color shouldn't be altered, also, respect whitespaces)
 (while translating press Ctrl+B to copy the original string into the translation box, then translate the text there)
-3. contact me (or make a pull request) providing the translated .MO file
+3. contact me (or make a pull request) providing the translated file
 
 i'll compile the translated `.po` file, and... After making some tests i'll add the new language into the program
 
